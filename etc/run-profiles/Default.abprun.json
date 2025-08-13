@@ -1,0 +1,14 @@
+﻿{
+  "applications": {
+    "MySaaSApplication": {
+      "type": "dotnet-project",
+      "launchUrl": "https://localhost:44322",
+      "healthCheckEndpoint": "/health-status",
+      "healthUiEndpoint": "/health-ui",
+      "path": "../../MySaaSApplication/MySaaSApplication.csproj",
+      "execution": {
+        "order": 0
+      }
+    }
+  }
+}

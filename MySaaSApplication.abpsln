@@ -1,0 +1,49 @@
+{
+  "id": "83996b7c-1398-44ee-9770-90fb9a037f25",
+  "template": "app-nolayers",
+  "versions": {
+    "LeptonX": "4.2.2",
+    "AbpFramework": "9.2.2",
+    "AbpCommercial": "9.2.2",
+    "AbpStudio": "1.1.1",
+    "TargetDotnetFramework": "net9.0"
+  },
+  "modules": {
+    "MySaaSApplication": {
+      "path": "MySaaSApplication.abpmdl"
+    }
+  },
+  "runProfiles": {
+    "Default": {
+      "path": "etc/run-profiles/Default.abprun.json"
+    }
+  },
+  "options": {
+    "httpRequests": {
+      "ignoredUrls": [
+      
+      ]
+    }
+  },
+  "creatingStudioConfiguration": {
+    "template": "app-nolayers",
+    "createdAbpStudioVersion": "1.1.1",
+    "multiTenancy": "true",
+    "runInstallLibs": "true",
+    "useLocalReferences": "false",
+    "uiFramework": "mvc",
+    "databaseProvider": "ef",
+    "runDbMigrator": "true",
+    "databaseManagementSystem": "postgresql",
+    "createInitialMigration": "true",
+    "theme": "leptonx",
+    "themeStyle": "system",
+    "themeMenuPlacement": "side",
+    "publicWebsite": "",
+    "optionalModules": "GDPR TextTemplateManagement LanguageManagement AuditLogging OpenIddictAdmin",
+    "socialLogin": "true",
+    "selectedLanguages": ["English", ],
+    "defaultLanguage": "English",
+    "createCommand": "abp new MySaaSApplication -t app-nolayers --ui-framework mvc --mobile  --database-provider ef --database-management-system postgresql --theme leptonx --no-tests --without-cms-kit --sample-crud-page --dont-run-bundling -no-file-management"
+  }
+}
